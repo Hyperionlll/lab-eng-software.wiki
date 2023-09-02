@@ -7,6 +7,4 @@ By Nautilus Company
 
 - [Game Design Document - GDD](https://github.com/Hyperionlll/lab-eng-software/wiki/Game-Design-Document-%E2%80%90-GDD)
 
--[Casos de Uso]
-
--[Diagrama de Sequências]
+-[Modelagem do Sistema] (https://github.com/Hyperionlll/lab-eng-software/wiki/Modelagem-do-Sistema)
